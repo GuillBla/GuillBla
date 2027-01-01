@@ -5,15 +5,19 @@
 
 <br>
 
-<p>FDE chez Wavestone, à Paris. Je construis aussi des sites interactifs, qui s'ouvrent tous dans le navigateur, sans compte ni installation.</p>
+<p>Consultant Data/IA chez Wavestone, je conçois et déploie des solutions d'IA générative : assistants multi-agents, RAG et chatbots, du cadrage avec les métiers jusqu'à la mise en production. Ingénieur diplômé des Mines de Saint-Étienne et de Polytechnique Montréal.</p>
 
 <p>
-<b>Web</b> : TypeScript, React, Three.js, Tailwind, Vite<br>
-<b>Données et calcul</b> : Python, NumPy, SciPy, Matplotlib<br>
-<b>Aussi</b> : Arduino, GitHub Actions
+<b>IA générative</b> : RAG, systèmes multi-agents, LangChain, Strands, AgentCore<br>
+<b>Data et machine learning</b> : Python, Pandas, Transformers, Optuna, deep learning<br>
+<b>Applications et déploiement</b> : Azure, GitHub Actions, Streamlit
 </p>
 
 <p><a href="https://www.linkedin.com/in/guillaume-blanch%C3%A9"><b>Me retrouver sur LinkedIn</b></a></p>
+
+<h2>Projets personnels</h2>
+
+<p>Des sites interactifs qui s'ouvrent dans le navigateur, sans compte ni installation.</p>
 
 <table>
 <tr>
