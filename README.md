@@ -1,11 +1,19 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banniere-dark.svg">
-  <img src="assets/banniere-light.svg" width="100%" alt="Guillaume Blanché, FDE @ Wavestone, Paris">
+  <img src="assets/banniere-light.svg" width="100%" alt="Guillaume Blanché : Formule 1, échecs, espace et physique">
 </picture>
 
 <br>
 
-Je construis des sites interactifs autour de la Formule 1, des échecs, de l'espace et de la physique. Ils s'ouvrent tous dans le navigateur, sans compte ni installation.
+<p>FDE chez Wavestone, à Paris. Je construis aussi des sites interactifs, qui s'ouvrent tous dans le navigateur, sans compte ni installation.</p>
+
+<p>
+<b>Web</b> : TypeScript, React, Three.js, Tailwind, Vite<br>
+<b>Données et calcul</b> : Python, NumPy, SciPy, Matplotlib<br>
+<b>Aussi</b> : Arduino, GitHub Actions
+</p>
+
+<p><a href="https://www.linkedin.com/in/guillaume-blanch%C3%A9"><b>Me retrouver sur LinkedIn</b></a></p>
 
 <table>
 <tr>
