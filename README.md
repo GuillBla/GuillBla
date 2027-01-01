@@ -5,7 +5,7 @@
 
 <br>
 
-<p>Consultant Data/IA chez Wavestone, je conçois et déploie des solutions d'IA générative : assistants multi-agents, RAG et chatbots, du cadrage avec les métiers jusqu'à la mise en production. Ingénieur diplômé des Mines de Saint-Étienne et de Polytechnique Montréal.</p>
+<p>FDE chez Wavestone, je conçois et déploie des solutions d'IA générative : assistants multi-agents, RAG et chatbots, du cadrage avec les métiers jusqu'à la mise en production. Ingénieur diplômé des Mines de Saint-Étienne et de Polytechnique Montréal.</p>
 
 <p>
 <b>IA générative</b> : RAG, systèmes multi-agents, LangChain, Strands, AgentCore<br>
